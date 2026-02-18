@@ -36,4 +36,4 @@
 
 ---
 
-⭐️ *“Code. Learn. Repeat.”*  
+⭐️ *“Code. Learn. Execute.”*  
